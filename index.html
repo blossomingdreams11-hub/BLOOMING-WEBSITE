@@ -9,7 +9,44 @@
 <body>
   <nav>
     <div class="container nav-wrap">
-      <div class="brand">BLOOMING</div>
+      <a class="brand brand-logo" href="index.html" aria-label="Blooming home">
+        <svg class="brand-mark" viewBox="0 0 340 80" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f7d774"/>
+              <stop offset="45%" stop-color="#ee6d8a"/>
+              <stop offset="100%" stop-color="#6d5df8"/>
+            </linearGradient>
+            <radialGradient id="petalGradient" cx="50%" cy="50%" r="70%">
+              <stop offset="0%" stop-color="#fff4c6" stop-opacity="0.98"/>
+              <stop offset="100%" stop-color="#f39cb8" stop-opacity="0.95"/>
+            </radialGradient>
+            <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#9cf0d1"/>
+              <stop offset="100%" stop-color="#5bb88a"/>
+            </linearGradient>
+            <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0,0,0,0.26)"/>
+            </filter>
+          </defs>
+          <g transform="translate(12 10)" filter="url(#glow)">
+            <g transform="translate(26 22) scale(1.08)">
+              <circle cx="0" cy="0" r="8" fill="url(#petalGradient)"/>
+              <circle cx="0" cy="-13" r="7.4" fill="url(#petalGradient)" opacity="0.92"/>
+              <circle cx="12" cy="-6" r="7.3" fill="url(#petalGradient)" opacity="0.9"/>
+              <circle cx="13" cy="8" r="7.4" fill="url(#petalGradient)" opacity="0.92"/>
+              <circle cx="0" cy="16" r="7.3" fill="url(#petalGradient)" opacity="0.9"/>
+              <circle cx="-12" cy="8" r="7.4" fill="url(#petalGradient)" opacity="0.9"/>
+              <circle cx="-12" cy="-6" r="7.3" fill="url(#petalGradient)" opacity="0.9"/>
+              <circle cx="0" cy="0" r="5.2" fill="#ffe08a" stroke="#f191b1" stroke-width="1.3"/>
+            </g>
+            <path d="M44 50 C 92 64, 156 66, 220 54 S 310 40, 316 52" fill="none" stroke="url(#brandGradient)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M132 56 C140 47,154 44,162 46 C154 50,146 58,138 64 Z" fill="url(#leafGradient)" opacity="0.92"/>
+            <path d="M210 52 C218 44,230 42,240 44 C232 48,224 56,216 62 Z" fill="url(#leafGradient)" opacity="0.88"/>
+            <text x="82" y="44" font-family="'Playfair Display', serif" font-size="40" font-weight="800" letter-spacing="3" fill="#ffffff" stroke="url(#brandGradient)" stroke-width="1.4" paint-order="stroke fill">BLOOMING</text>
+          </g>
+        </svg>
+      </a>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -25,7 +62,45 @@
     <div class="container hero-grid">
       <div class="reveal">
         <div class="badge">Luxury Floral & Event Artistry</div>
-        <h1>BLOOMING – <span class="highlight">Blossoming Dreams, Crafting Moments</span></h1>
+        <h1 class="hero-title">
+          <svg class="hero-wordmark" viewBox="0 0 340 80" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="heroBrandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f7d774"/>
+                <stop offset="45%" stop-color="#ee6d8a"/>
+                <stop offset="100%" stop-color="#6d5df8"/>
+              </linearGradient>
+              <radialGradient id="heroPetalGradient" cx="50%" cy="50%" r="70%">
+                <stop offset="0%" stop-color="#fff4c6" stop-opacity="0.98"/>
+                <stop offset="100%" stop-color="#f39cb8" stop-opacity="0.95"/>
+              </radialGradient>
+              <linearGradient id="heroLeafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#9cf0d1"/>
+                <stop offset="100%" stop-color="#5bb88a"/>
+              </linearGradient>
+              <filter id="heroGlow" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="rgba(0,0,0,0.26)"/>
+              </filter>
+            </defs>
+            <g transform="translate(12 10)" filter="url(#heroGlow)">
+              <g transform="translate(26 22) scale(1.08)">
+                <circle cx="0" cy="0" r="8" fill="url(#heroPetalGradient)"/>
+                <circle cx="0" cy="-13" r="7.4" fill="url(#heroPetalGradient)" opacity="0.92"/>
+                <circle cx="12" cy="-6" r="7.3" fill="url(#heroPetalGradient)" opacity="0.9"/>
+                <circle cx="13" cy="8" r="7.4" fill="url(#heroPetalGradient)" opacity="0.92"/>
+                <circle cx="0" cy="16" r="7.3" fill="url(#heroPetalGradient)" opacity="0.9"/>
+                <circle cx="-12" cy="8" r="7.4" fill="url(#heroPetalGradient)" opacity="0.9"/>
+                <circle cx="-12" cy="-6" r="7.3" fill="url(#heroPetalGradient)" opacity="0.9"/>
+                <circle cx="0" cy="0" r="5.2" fill="#ffe08a" stroke="#f191b1" stroke-width="1.3"/>
+              </g>
+              <path d="M44 50 C 92 64, 156 66, 220 54 S 310 40, 316 52" fill="none" stroke="url(#heroBrandGradient)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M132 56 C140 47,154 44,162 46 C154 50,146 58,138 64 Z" fill="url(#heroLeafGradient)" opacity="0.92"/>
+              <path d="M210 52 C218 44,230 42,240 44 C232 48,224 56,216 62 Z" fill="url(#heroLeafGradient)" opacity="0.88"/>
+              <text x="82" y="44" font-family="'Playfair Display', serif" font-size="40" font-weight="800" letter-spacing="3" fill="#ffffff" stroke="url(#heroBrandGradient)" stroke-width="1.4" paint-order="stroke fill">BLOOMING</text>
+            </g>
+          </svg>
+          <span class="highlight">Blossoming Dreams, Crafting Moments</span>
+        </h1>
         <p class="lead">Transforming moments into unforgettable memories with bespoke floral designs and event decorations.</p>
         <div class="tag-grid">
           <span class="tag">Weddings</span>
@@ -36,7 +111,7 @@
         </div>
         <div style="margin-top:20px; display:flex; gap:12px; flex-wrap:wrap;">
           <a class="btn" href="services.html">Explore Services</a>
-          <a class="btn" href="gallery.html" style="background:linear-gradient(135deg,var(--gold),#f7e0a3); box-shadow:0 10px 30px rgba(214,183,106,0.35);">View Portfolio</a>
+          <a class="btn btn-alt" href="gallery.html">View Portfolio</a>
         </div>
       </div>
     </div>
